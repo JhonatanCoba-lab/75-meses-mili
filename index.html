@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#541c32">
+  <title>75 meses contigo, mi reyna ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <div class="hearts" aria-hidden="true">♡　✦　♡　✧　♡</div>
+  <section id="pantallaClave" class="gate">
+    <div class="gate-card">
+      <div class="heart-icon">♥</div>
+      <p class="eyebrow">UNA SORPRESA PARA ALGUIEN MUY ESPECIAL</p>
+      <h1>Hola, mi<br><em>Ojoncita</em></h1>
+      <p>Preparé este pequeño lugar lleno de nuestros recuerdos. Hay una sorpresa esperándote…</p>
+      <label for="clave">Ingresa nuestra fecha especial</label>
+      <input id="clave" type="password" inputmode="numeric" placeholder="DDMMYY" maxlength="6" autocomplete="off">
+      <button id="entrar" class="btn btn-primary">Abrir mi sorpresa <span>♡</span></button>
+      <p id="errorClave" class="error" aria-live="polite"></p>
+      <small>Una fecha que siempre vivirá en mi corazón · 12.09.2020</small>
+    </div>
+  </section>
+
+  <main id="contenido" class="hidden">
+    <header class="hero">
+      <span class="hero-kicker">12 DE SEPTIEMBRE DE 2020 · PARA SIEMPRE</span>
+      <div class="hero-heart">♡</div>
+      <h1>75 meses<br><em>contigo</em></h1>
+      <p class="hero-sub">Para ti,Mi Ojoncita, mi reyna, mi vida.</p>
+      <p class="hero-note">Hay historias que uno no quiere terminar de contar.<br>La nuestra es mi favorita.</p>
+      <a href="#contador" class="scroll-link">Nuestra historia continúa ↓</a>
+    </header>
+
+    <section id="contador" class="section counter-section">
+      <p class="eyebrow">DESDE AQUEL 12 DE SEPTIEMBRE</p>
+      <h2>El tiempo más bonito<br><em>es el que vivo contigo</em></h2>
+      <div class="counter-grid">
+        <div class="counter-box"><strong id="meses">75</strong><span>meses</span></div>
+        <div class="counter-box"><strong id="dias">00</strong><span>días</span></div>
+        <div class="counter-box"><strong id="horas">00</strong><span>horas</span></div>
+        <div class="counter-box"><strong id="minutos">00</strong><span>minutos</span></div>
+        <div class="counter-box"><strong id="segundos">00</strong><span>segundos</span></div>
+      </div>
+      <p class="soft-note">Y si volviera a empezar, volvería a elegirte. ❤️</p>
+    </section>
+
+    <section class="section gallery-section">
+      <p class="eyebrow">PEDACITOS DE NUESTRA HISTORIA</p>
+      <h2>Nuestros <em>recuerdos</em></h2>
+      <p class="section-intro">Cada fotografía guarda un instante, una sonrisa y una razón más para agradecer que nuestros caminos se encontraron.</p>
+      <div class="carousel">
+        <button class="carousel-arrow" id="anterior" aria-label="Fotografía anterior">‹</button>
+        <figure class="photo-frame">
+          <img id="fotoCarrusel" src="img/recuerdo01.jpeg" alt="Un recuerdo de Jhonatan y Mili">
+          <figcaption id="pieFoto">Un recuerdo nuestro ❤️</figcaption>
+        </figure>
+        <button class="carousel-arrow" id="siguiente" aria-label="Fotografía siguiente">›</button>
+      </div>
+      <div class="dots" id="puntos" aria-label="Elegir fotografía"></div>
+      <p class="photo-count" id="contadorFotos">1 / 16</p>
+    </section>
+
+    <section class="section letter-section">
+      <p class="eyebrow">UNAS PALABRAS DESDE EL CORAZÓN</p>
+      <h2>Una carta <em>para ti</em></h2>
+      <p class="section-intro">Hay cosas que merecen leerse despacito…</p>
+      <button id="abrirCarta" class="envelope" aria-expanded="false">
+        <span class="envelope-icon">✉</span><span>Abre tu carta, mi amor</span><span class="envelope-heart">♥</span>
+      </button>
+      <article id="carta" class="letter-card hidden">
+        <p>Mi amor:</p>
+        <p>Hoy cumplimos 75 meses juntos y, aunque la distancia nos tenga separados por unos kilómetros, siento que estás aquí conmigo en cada pensamiento. Seis años y tres meses se dicen fácil, pero detrás de ese número hay miles de risas, aprendizajes, abrazos que curan todo y una historia que no cambiaría por nada del mundo.</p>
+        <p>Quise hacerte este pequeño rincón digital con mis propias manos para recordarte lo mucho que significas para mí. Eres esa persona bonita por dentro y por fuera que hace que todo valga la pena. Como dice nuestra canción, sigo creyendo en ti, en mí y en todo lo que seguimos construyendo paso a paso, sin importar qué tan lejos estemos hoy.</p>
+        <p>Gracias por tu paciencia, por tu ternura, por ser la mejor mujer y por seguir siéndolo cada día. Me haces muchísima falta, pero saber que eres tú quien está a unos kilómetros de mí hace que cada día de espera valga la pena.</p>
+        <p>¡Felices 75 meses, mi vida! Por toda una vida más juntos.</p>
+        <p class="signature">Con todo mi amor,<br><strong>Jhonatan</strong> ❤️</p>
+      </article>
+    </section>
+
+    <section class="section reasons-section">
+      <p class="eyebrow">75 MESES · 75 RAZONES</p>
+      <h2>Y todavía encuentro<br><em>mil razones más</em></h2>
+      <p class="section-intro">Toca el botón y descubre una de las tantas cosas que amo de ti.</p>
+      <div class="reason-card"><span class="reason-number" id="numeroRazon">01 / 75</span><p id="razon">Tu sonrisa tiene la capacidad de mejorar cualquier día.</p><span class="reason-heart">♡</span></div>
+      <button id="botonRazon" class="btn btn-primary">Dame otra razón ♥</button>
+    </section>
+
+    <section class="final-section">
+      <div class="final-heart">♥</div>
+      <p class="eyebrow">MI PROMESA</p>
+      <h2>Te elegiría<br><em>una y mil veces</em></h2>
+      <p>Mi Ojoncita, mi reyna, mi vida: no importa cuántos kilómetros haya entre nosotros ni cuántos días tengamos que esperar. Quiero seguir construyendo contigo, aprendiendo contigo y celebrando cada nuevo capítulo de nuestra historia.</p>
+      <p class="final-big">Te amo hasta el infinito. ♾️</p>
+      <p class="signature">Siempre tuyo,<br><strong>Jhonatan</strong></p>
+    </section>
+    <footer>Hecho con amor, para Mili. <span>♡</span> · 75 meses y toda una vida por delante.</footer>
+  </main>
+  <div id="lluviaCorazones" class="heart-rain" aria-hidden="true"></div>
+  <aside id="reproductorFlotante" class="music-dock hidden" aria-label="Nuestra canción">
+    <div class="music-dock-label"><span>♫</span> Creo en ti · Reik</div>
+    <audio id="audioCancion" class="audio-cancion" controls preload="none" loop>
+      <source src="musica/creo-en-ti.mp3" type="audio/mpeg">
+      Tu navegador no puede reproducir este audio.
+    </audio>
+    <button id="cerrarMusica" class="music-close" type="button" aria-label="Ocultar reproductor">×</button>
+  </aside>
+  <script src="js/script.js"></script>
+</body>
+</html>
